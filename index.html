@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Staney Varghese</title>
+<meta name="claude:search" content="Personal website of Staney Varghese, a Toronto-based product leader with over 15 years of experience across fintech, digital health, edtech, commerce and streaming media. It reads like an online résumé or portfolio: an illustrated career roadmap, headline numbers, leadership strengths, a role-by-role experience timeline, selected work, recommendations, education and contact. Calm deep teal, white and soft gold styling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1a1c);--ink:light-dark(#16262a,#e8efee);--soft:light-dark(#4d6569,#a3b6b7);
+--teal:#0d4f56;--teal2:light-dark(#eef4f3,#15272a);--num:light-dark(#0d4f56,#8fc9c4);--ochre:light-dark(#9a6a1c,#d9a54a);--line:light-dark(#dbe6e5,#24383b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:800}
+h2{font-size:clamp(30px,4vw,42px);margin-bottom:28px}
+a{color:inherit}
+.band{padding-block:clamp(44px,6vw,92px);padding-inline:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px max(5vw,16px);background:var(--teal);color:#eef5f4;border-bottom:1px solid #ffffff14}
+nav b{font-size:18px;font-weight:600;white-space:nowrap}
+nav .links{display:flex;gap:2px;overflow-x:auto}
+nav .links a{flex:none;text-decoration:none;padding:12px 10px;border-radius:6px;font-weight:500;font-size:15px}
+nav .links a:hover,nav .links a:focus-visible{background:#ffffff1c}
+.hero{background:var(--teal);color:#eef5f4;padding-bottom:0}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:end}
+.hero .txt{padding-bottom:clamp(40px,6vw,84px)}
+.open{display:inline-flex;align-items:center;gap:8px;background:#ffffff14;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500;margin-bottom:18px}
+.open i{width:9px;height:9px;border-radius:50%;background:#7fd6a4}
+.hero h1{font-size:clamp(38px,5.4vw,58px)}
+.hero .role{font-weight:600;color:#e9c37a;font-size:clamp(17px,1.8vw,20px);margin:14px 0 0}
+.hero p.lead{font-size:clamp(17px,1.7vw,19px);max-width:44ch;margin:16px 0 28px;color:#d3e3e1}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:6px;background:#eef5f4;color:var(--teal);font-weight:600;text-decoration:none;border:0;font-size:16px;cursor:pointer;font-family:inherit}
+.btn.alt{background:transparent;color:#eef5f4;box-shadow:inset 0 0 0 1.5px #eef5f499}
+.ctas{display:flex;gap:10px;flex-wrap:wrap}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #e9c37a;outline-offset:3px}
+.hero svg{width:100%;height:auto;display:block}
+.logos{background:#0a3c42;color:#bcd3d0;padding:18px max(5vw,16px)}
+.logos .in{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;font-weight:600;font-size:15px}
+.logos span:first-child{font-weight:400;opacity:.8}
+.stats{background:var(--teal2)}
+.stats .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.stats strong{display:block;font-size:clamp(34px,4.6vw,50px);font-weight:800;color:var(--num);line-height:1;margin-bottom:6px}
+.stats span{color:var(--soft);font-size:15px;line-height:1.4;display:block}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+.pillars h3{font-size:21px;margin:14px 0 8px}
+.pillars p{margin:0;color:var(--soft)}
+.pillars svg{width:44px;height:44px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px}
+.chips span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px}
+.exp{background:var(--teal2)}
+.job{display:grid;grid-template-columns:170px minmax(0,1fr);gap:28px;padding:26px 0;border-top:1px solid var(--line)}
+.job:last-child{border-bottom:1px solid var(--line)}
+.job time{color:var(--soft);font-weight:500;font-size:15px;padding-top:3px}
+.job h3{font-size:21px}
+.job .t{color:var(--ochre);font-weight:600;margin:4px 0 6px}
+.job .ab{color:var(--soft);font-size:15px;margin:0 0 8px}
+.job ul{margin:0;padding-left:20px;max-width:72ch}
+.job li{margin:4px 0}
+.work{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}
+.case{border:1px solid var(--line);border-radius:10px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.case .k{font-size:14px;font-weight:600;color:var(--ochre)}
+.case h3{font-size:21px}
+.case p{margin:0;color:var(--soft)}
+.case b{color:var(--num);font-weight:800}
+.case.feat{border-color:var(--teal);box-shadow:inset 4px 0 0 var(--teal)}
+.case .go{margin-top:auto;padding-top:6px;font-weight:600;color:var(--num);text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.quotes{background:var(--teal);color:#eef5f4}
+.qs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+blockquote{margin:0;padding:0}
+blockquote p{font-size:clamp(17px,1.7vw,19px);margin:0 0 16px;color:#e3eeec}
+blockquote p::before{content:"“";display:block;font-size:56px;line-height:.6;color:#e9c37a;font-weight:800;margin-bottom:6px}
+cite{font-style:normal;font-weight:600}
+cite span{display:block;font-weight:400;color:#a9c6c3;font-size:15px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
+.two h3{font-size:22px;margin-bottom:16px}
+.ed{padding:14px 0;border-top:1px solid var(--line)}
+.ed b{display:block}
+.ed span{color:var(--soft);font-size:15px}
+.two ul{margin:0;padding-left:20px}
+.two li{margin:8px 0}
+.contact{background:var(--teal);color:#eef5f4}
+.contact .in{display:flex;flex-wrap:wrap;gap:28px;align-items:end;justify-content:space-between}
+.contact p{margin:0;font-size:19px;max-width:46ch;color:#d3e3e1}
+.mail{font-size:clamp(22px,3.4vw,32px);font-weight:600;overflow-wrap:anywhere}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+footer{background:#0a3c42;color:#a9c6c3;padding:22px max(5vw,16px);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:820px){.hero .in,.pillars,.qs,.two{grid-template-columns:minmax(0,1fr)}.hero .txt{padding-bottom:0}.job{grid-template-columns:minmax(0,1fr);gap:6px}.stats .in{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav>
+  <b>Staney Varghese</b>
+  <div class="links"><a href="#strengths">Strengths</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+</nav>
+
+<header class="band hero">
+  <div class="in">
+    <div class="txt">
+      <div class="open"><i></i>Open to senior product leadership roles</div>
+      <h1>Staney Varghese</h1>
+      <p class="role">Product leader · Agentic AI · 15+ years</p>
+      <p class="lead">I launch and scale B2B and B2C products, from zero-to-one to 100M users, and build the teams behind them. Engineer by training, MBA by choice, with product leadership across North America, Europe and Asia.</p>
+      <div class="ctas"><a class="btn" href="#contact">Get in touch</a><a class="btn alt" href="#experience">See experience</a></div>
+    </div>
+    <svg viewBox="0 0 640 440" role="img" aria-label="Illustrated career roadmap winding over layered hills: Engineering, Streaming, EdTech, Health and AI and fintech">
+      <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d4f56"/><stop offset="1" stop-color="#2f7a78"/></linearGradient></defs>
+      <rect width="640" height="440" fill="url(#sky)"/>
+      <circle cx="510" cy="100" r="44" fill="#e9c37a" opacity=".9"/>
+      <path d="M0 250 C120 200 240 230 360 215 S560 180 640 200 V440 H0Z" fill="#3f8a86"/>
+      <path d="M0 300 C140 260 280 300 400 280 S580 260 640 270 V440 H0Z" fill="#5fa39c"/>
+      <path d="M0 360 C160 330 320 360 460 345 S600 340 640 350 V440 H0Z" fill="#cfe3df"/>
+      <path d="M40 420 C140 390 110 330 220 320 S330 290 360 255 S470 215 560 200" stroke="#f7f3ea" stroke-width="7" fill="none" stroke-linecap="round" stroke-dasharray="2 14"/>
+      <g font-family="Libre Franklin, sans-serif" font-size="15" font-weight="600">
+        <g transform="translate(92 402)"><circle r="10" fill="#e9c37a" stroke="#fff" stroke-width="3"/><text x="16" y="-12" fill="#0d4f56">Engineering</text><text x="16" y="6" fill="#0d4f56" font-weight="400" font-size="13">2005</text></g>
+        <g transform="translate(220 320)" fill="#f7f3ea"><circle r="10" fill="#e9c37a" stroke="#fff" stroke-width="3"/><text x="-36" y="-30">Streaming</text><text x="-14" y="-14" font-weight="400" font-size="13">2011</text></g>
+        <g transform="translate(360 255)" fill="#f7f3ea"><circle r="10" fill="#e9c37a" stroke="#fff" stroke-width="3"/><text x="-26" y="-30">EdTech</text><text x="-14" y="-14" font-weight="400" font-size="13">2018</text></g>
+        <g transform="translate(470 213)" fill="#f7f3ea"><circle r="10" fill="#e9c37a" stroke="#fff" stroke-width="3"/><text x="-22" y="-30">Health</text><text x="-14" y="-14" font-weight="400" font-size="13">2024</text></g>
+        <g transform="translate(560 200)" fill="#f7f3ea"><rect x="-2" y="-46" width="4" height="46"/><path d="M2 -46 L34 -36 L2 -26Z" fill="#e9c37a"/><text x="-40" y="24">AI + fintech</text><text x="-14" y="40" font-weight="400" font-size="13">2026</text></g>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<div class="logos"><div class="in"><span>Product leadership at</span><span>Borrowell</span><span>Shoppers Drug Mart / Loblaw</span><span>Prodigy Education</span><span>Blue Ant Media</span><span>Rogers</span></div></div>
+
+<section class="band stats">
+  <div class="in" id="stats"></div>
+</section>
+
+<section class="band" id="strengths">
+  <div class="in">
+    <h2>What I bring</h2>
+    <div class="pillars" id="pillars"></div>
+    <div class="chips" id="chips"></div>
+  </div>
+</section>
+
+<section class="band exp" id="experience">
+  <div class="in">
+    <h2>Experience</h2>
+    <div id="jobs"></div>
+  </div>
+</section>
+
+<section class="band" id="work">
+  <div class="in">
+    <h2>Selected work</h2>
+    <div class="work" id="cases"></div>
+  </div>
+</section>
+
+<section class="band quotes">
+  <div class="in">
+    <h2>What colleagues say</h2>
+    <div class="qs" id="qs"></div>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="in two">
+    <div>
+      <h3>Education</h3>
+      <div class="ed"><b>MBA, Product Management and Strategy</b><span>Schulich School of Business, York University · 2011 · President, Schulich Marketing Association</span></div>
+      <div class="ed"><b>B.Tech (Honours), Computer Science Engineering</b><span>University of Kerala · 2005 · Dean's Honours List, top 1% of graduating batch</span></div>
+    </div>
+    <div>
+      <h3>Beyond work</h3>
+      <ul>
+        <li>Co-wrote and co-directed <i>Journey through Genesis</i>, an original 140-minute musical with a 150+ member cast, at the Rose Theatre, Brampton.</li>
+        <li>Writer and director of stage plays performed across the GTA.</li>
+        <li>Toronto Digital Citizen Advisor for the City of Toronto's Web Revitalization Project.</li>
+        <li>Event organizer and volunteer at TIFF since 2014.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="in">
+    <div>
+      <h2>Let's talk</h2>
+      <p>I'm exploring VP, Head of Product and Senior Director roles, especially in AI-driven, consumer and SaaS products. Based in Toronto, open to remote and hybrid.</p>
+    </div>
+    <div>
+      <div class="mail" id="mail">staneymv@gmail.com</div>
+      <div class="row"><button class="btn" id="copy">Copy email</button><a class="btn alt" href="https://www.linkedin.com/in/staneymv/">LinkedIn</a></div>
+    </div>
+  </div>
+</section>
+
+<footer><span>© 2026 Staney Varghese</span><span>Toronto, Ontario</span></footer>
+
+<script>
+{
+const stats=[
+ ["15+","years in product and business leadership"],
+ ["100M+","users on Prodigy Education's platform"],
+ ["60+","countries reached by the Love Nature streaming service"],
+ ["3","continents: North America, Europe and Asia"]
+];
+const icon=d=>`<svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="10" fill="#0d4f56"/>${d}</svg>`;
+const pillars=[
+ {h:"AI product strategy",p:"Agentic AI strategy, LLM-powered customer experiences, MCP-based integrations, AI-enabled product workflows and hands-on model evaluation.",i:'<circle cx="22" cy="22" r="6" fill="#e9c37a"/><path d="M22 8v6M22 30v6M8 22h6M30 22h6M12 12l4 4M28 28l4 4M32 12l-4 4M12 32l4-4" stroke="#cfe3df" stroke-width="2.5" stroke-linecap="round"/>'},
+ {h:"Zero-to-one and scale",p:"Building new products, scaling B2B SaaS and marketplace platforms, and driving product-market fit and monetization across global markets.",i:'<path d="M10 32 H18 V24 H26 V16 H34" stroke="#e9c37a" stroke-width="3" fill="none" stroke-linejoin="round"/><circle cx="34" cy="12" r="3" fill="#cfe3df"/>'},
+ {h:"Teams and alignment",p:"Deep engineering roots, aligning Product, Engineering, Design and go-to-market teams, and reporting to CEOs, boards and investors.",i:'<circle cx="16" cy="19" r="5" fill="#e9c37a"/><circle cx="28" cy="19" r="5" fill="#cfe3df"/><path d="M8 33 q8 -9 16 0 M20 33 q8 -9 16 0" stroke="#cfe3df" stroke-width="3" fill="none"/>'}
+];
+const chips=["Product vision and strategy","Generative and agentic AI","Product-led growth","Revenue growth and monetization","AI-enabled transformation","Data-driven decisions","Executive and board alignment","0-to-1 innovation","Product operating models"];
+const jobs=[
+ {w:"Apr 2026 – now",c:"Borrowell",t:"Sr. Director of Product",a:"Canadian fintech trusted by 1 in 9 Canadians",b:["Leads agentic AI product strategy for financial guidance, product discovery and support, including an MCP-based AI assistant proof of concept.","Owns strategy across marketplace conversion, engagement, subscription monetization and a new multi-tier membership; reports to the CPO and coaches three PMs."]},
+ {w:"Mar 2025 – Apr 2026",c:"Shoppers Drug Mart / Loblaw",t:"Director of Product",a:"Canada's leading pharmacy retailer",b:["End-to-end owner of the PC Health app: strategy, roadmap, North Star metrics and KPIs from acquisition to retention.","Led the digital chronic disease management strategy, connected health and wearables, and the blend of digital and in-pharmacy care."]},
+ {w:"Feb 2024 – Mar 2025",c:"LockeBio",t:"Head of Product",a:"White-label telehealth platform",b:["Owned vision and roadmap for a vertical SaaS platform spanning patient intake, telemedicine, provider and pharmacy workflows."]},
+ {w:"Jan 2023 – Feb 2024",c:"Nautical Commerce",t:"Head of Product",a:"B2B SaaS for multi-vendor marketplaces · New York and Toronto",b:["Owned strategy, roadmap and discovery for a headless, multi-vendor commerce platform serving operators, merchants and vendors."]},
+ {w:"May 2018 – Dec 2022",c:"Prodigy Education",t:"Sr. Director of Product, International",a:"100M+ users · promoted twice, from Product Lead",b:["Led the international division, expanding into new markets including India and Southeast Asia, with P&L ownership.","Reported to the CEO as part of the executive team and presented to the board and investors."]},
+ {w:"Aug 2015 – May 2018",c:"Blue Ant Media",t:"Director of Product",a:"Content producer and channel operator · Toronto and London",b:["Launched the Love Nature SVOD service, the world's largest 4K nature library, from concept to more than 60 countries.","Built partnerships for subscriber acquisition that led to 45% quarter-over-quarter growth."]},
+ {w:"Oct 2011 – Aug 2015",c:"Rogers Communications",t:"Product Manager, Rogers Anyplace TV",a:"Canada's largest wireless provider",b:["Launched Rogers Anyplace TV on Xbox One, the first cable-authenticated app of its kind in North America, raising NPS by over 65%.","Managed 25+ broadcast and studio partners including Disney, AMC and HBO."]},
+ {w:"Sept 2005 – May 2009",c:"Mindtree",t:"Senior Software Engineer",a:"Bangalore and Washington, DC",b:["Led an 8-person, USD 10M account and grew it 60% in two years; delivered live-streaming products for Intel, Samsung, Cisco and others."]}
+];
+const cases=[
+ {k:"AI evaluation · Personal research project",f:1,h:"Can we trust automated graders on Canadian credit questions?",p:"Built an open evaluation of how AI models answer Canadian consumer credit questions, with 57 expert-reviewed questions and 100 answers labelled blind. Models drifted to US facts on <b>44%</b> of Canada-specific questions, a rule-based grader missed <b>about half</b> of the flawed answers and an AI judge missed <b>two-thirds</b>: a direct risk when graders become reward signals for training.",u:"https://github.com/staneymv/canadian-credit-eval",l:"View the code and findings on GitHub"},
+ {k:"Agentic AI · Borrowell",h:"A unified AI assistant for personal finance",p:"Defined a proof of concept built on Model Context Protocol, comparing conversational AI platforms with OpenAI models on quality, integration effort and cost. Also started an AI Copy Coach for product content."},
+ {k:"Digital health · Shoppers Drug Mart",h:"Turning PC Health into a daily habit",p:"Moved the app from one-off pharmacy visits toward continuous, personalized care with wearables, health journeys and the national pharmacy network."},
+ {k:"Global expansion · Prodigy",h:"Taking a 100M-user product international",p:"Built and led the international division, launching in new markets such as India and Southeast Asia, as part of the CEO's executive team."},
+ {k:"Zero-to-one · Blue Ant Media",h:"Launching Love Nature worldwide",p:"Took a 4K nature streaming service from concept to <b>60+ countries</b>, with partnerships that drove <b>45%</b> quarter-over-quarter growth."},
+ {k:"Platform first · Rogers",h:"Rogers Anyplace TV on Xbox One",p:"Launched the first cable-authenticated app of its kind in North America, helping raise NPS by <b>over 65%</b>."}
+];
+const quotes=[
+ {q:"Staney combines a vision for product with solid knowledge of the industry and current and future technologies. He is a strategic thinker who can be relied upon to take a measured approach to building new products… a great collaborator who puts team first.",n:"Laura Pearce",r:"Head of Marketing, Google Canada"},
+ {q:"Staney likes to take ownership and drive initiatives forward, at the same time showing sincere dedication and passion to provide the end-user the best experience possible. He is collaborative, has an eye for detail and has excellent communication skills.",n:"Niraj Desai",r:"Head of Linear TV Product Management, Amazon Prime Video"}
+];
+const $=s=>document.querySelector(s);
+$('#stats').innerHTML=stats.map(s=>`<div><strong>${s[0]}</strong><span>${s[1]}</span></div>`).join('');
+$('#pillars').innerHTML=pillars.map(p=>`<div>${icon(p.i)}<h3>${p.h}</h3><p>${p.p}</p></div>`).join('');
+$('#chips').innerHTML=chips.map(c=>`<span>${c}</span>`).join('');
+$('#jobs').innerHTML=jobs.map(j=>`<div class="job"><time>${j.w}</time><div><h3>${j.c}</h3><div class="t">${j.t}</div><p class="ab">${j.a}</p><ul>${j.b.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`).join('');
+$('#cases').innerHTML=cases.map(c=>`<article class="case${c.f?' feat':''}"><div class="k">${c.k}</div><h3>${c.h}</h3><p>${c.p}</p>${c.u?`<a class="go" href="${c.u}" target="_blank" rel="noopener">${c.l} →</a>`:''}</article>`).join('');
+$('#qs').innerHTML=quotes.map(q=>`<blockquote><p>${q.q}</p><cite>${q.n}<span>${q.r}</span></cite></blockquote>`).join('');
+
+const copy=$('#copy');
+copy.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText($('#mail').textContent.trim());copy.textContent='Copied!'}
+  catch(e){copy.textContent='Select and copy the address'}
+  setTimeout(()=>copy.textContent='Copy email',2000);
+});
+}
+</script>
+</body>
+</html>
